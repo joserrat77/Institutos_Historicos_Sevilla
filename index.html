@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoryMap Interactivo | Plantilla uMap</title>
+  <link rel="icon" type="image/png" href="https://umap.openstreetmap.fr/static/img/favicon.png">
+  <style>
+    /* ----------- ESTILOS BASE ----------- */
+    :root {
+      --bg-color: #f8f8f8;
+      --text-color: #222;
+      --accent-color: #0066cc;
+      --chapter-bg: #ffffffcc;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      background: linear-gradient(135deg, var(--accent-color), #0099ff);
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+
+    /* ----------- CAPÍTULOS ----------- */
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .chapter {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background-color: var(--chapter-bg);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 16px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .chapter:hover {
+      transform: scale(1.01);
+    }
+
+    .chapter img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin: 1rem 0;
+    }
+
+    .chapter h2 {
+      margin-bottom: 0.5rem;
+      color: var(--accent-color);
+    }
+
+    .chapter p {
+      text-align: justify;
+      margin-bottom: 1rem;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 480px;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #666;
+      border-top: 1px solid #ddd;
+      background-color: #fafafa;
+    }
+
+    footer a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    /* ----------- RESPONSIVE ----------- */
+    @media (max-width: 700px) {
+      header h1 { font-size: 1.8rem; }
+      .chapter { margin: 2rem 1rem; padding: 1.5rem; }
+      .map-frame { height: 360px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Los institutos históricos de Sevilla</h1>
+    <p>Un recorrido histórico creado en uMap por los institutos más antiguos de Sevilla.</p>
+  </header>
+
+  <main>
+
+    <!-- 🔹 CAPÍTULO 1 -->
+    <section class="chapter">
+      <h2>1848 — IES San Isidoro</h2>
+      <img src="assets/IES San Isidoro.jpg" alt="Imagen descriptiva del capítulo 1">
+      <p>El Instituto «San Isidoro» es el más antiguo de Sevilla. Tuvo su inicio como Instituto Provincial de Sevilla en el año 1845, a consecuencia de una reforma de la enseñanza que se conoce como «Plan Pidal».</p>
+
+
+      <iframe class="map-frame"
+        src="https://umap.openstreetmap.fr/es/map/los-institutos-de-educacion-historicos-de-la-ciuda_1357203?scaleControl=false&miniMap=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=false&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=false&homeControl=false#18/37.395439/-5.994763"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </section>
+
+    <!-- 🔹 CAPÍTULO 2 -->
+    <section class="chapter">
+      <h2>1933 — IES Murillo</h2>
+      <img src="assets/IES Murillo antigua sede.jpg" alt="Imagen descriptiva del capítulo 2">
+      <p>El IES Murillo de Sevilla es el segundo instituto más antiguo de la ciudad, y fue creado el 23 de octubre de 1933 como Instituto Nacional de Segunda Enseñanza durante la Segunda República. Inicialmente ubicado en la calle Florida, pasó por el Pabellón de Argentina, el Palacio de San Telmo y se trasladó a su sede actual en José Recuerda Rubio en 1992.</p>
+
+      <iframe class="map-frame"
+        src="https://umap.openstreetmap.fr/es/map/los-institutos-de-educacion-historicos-de-la-ciuda_1357203?scaleControl=false&miniMap=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=false&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=false&homeControl=false#18/37.379830/-5.978180"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </section>
+
+    <!-- 🔹 CAPÍTULO 3 -->
+    <section class="chapter">
+      <h2>1966 — IES Velázquez</h2>
+      <img src="assets/IES Velázquez.jpg" alt="Imagen descriptiva del capítulo 3">
+      <p>El IES Velázquez de Sevilla, fundado en 1966, es el tercero en antigüedad de los institutos históricos de la ciudad, originalmente reservado a la Sección Femenina. Situado en el casco histórico, evolucionó a centro mixto a principios de los años 80.</p>
+
+      <iframe class="map-frame"
+        src="https://umap.openstreetmap.fr/es/map/los-institutos-de-educacion-historicos-de-la-ciuda_1357203?scaleControl=false&miniMap=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=false&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=false&homeControl=false#18/37.391735/-5.988715"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Creado con <a href="https://umap.openstreetmap.fr/es/" target="_blank">uMap</a> y HTML5 por <strong>José María García Montes</strong>· Plantilla adaptable por <strong>María Ariza</strong> · © 2026</p>
+  </footer>
+
+</body>
+</html>
+ 
+logo
+RTVE Financiado por la Unión Europea - NextGenerationUE Ministerio de Cultura y Deporte Plan de Recuperación, Transformación y Resiliencia
+    
+© Proyecto HAZ, todos los derechos reservados
+Aviso Legal
+Política de privacidad
+Política de cookies
